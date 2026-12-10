@@ -1,4 +1,4 @@
 # Constrio-Sperrliste: gesperrte Lizenz-Nummern, unterschrieben vom Control Center.
-# Stand 2026-12-10T16:01:57Z (UTC), 1 gesperrt. Keine Kundendaten. Nicht von Hand ändern:
+# Stand 2026-12-10T19:15:49Z (UTC), 0 gesperrt. Keine Kundendaten. Nicht von Hand ändern:
 # Die App prüft die Unterschrift und nimmt nur diese Datei an.
-CSPERR1.dj0xCnN0YW5kPTIwMjYtMTItMTBUMTY6MDE6NTdaCmdlc3BlcnJ0PUMtMjAyNi0wMDA0Cg.MEYCIQCOUC4YPdvNV6OipZkYHmx-FW7ZceBHPNyv0inSl75OXAIhAIVYfrMOZbc5LPERgtJgt6MnF9GFcLh8romjSX6A7tII
+CSPERR1.dj0xCnN0YW5kPTIwMjYtMTItMTBUMTk6MTU6NDlaCmdlc3BlcnJ0PQo.MEQCIH_zW34ZatXC9zCKZP8e4RviNS2C8kOvLBov7i-S0oaWAiByekz3U3Cs6WP1-A6PEnzffsPr3hejzYqh4bOIeweMjQ
